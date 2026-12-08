@@ -1,5 +1,11 @@
 # Machine Learning Based Buyer Segmentation and Investment Profiling for Real Estate Market Intelligence
 
+## 🚀 Live Dashboard
+
+[Open Real Estate Buyer Segmentation Dashboard](https://real-estate-buyer-segmentation-czc5ahvrycrnhqnyayukgk.streamlit.app/)
+
+Note: The public dashboard uses a synthetic demo dataset. The original dataset is kept private.
+
 ## Project Overview
 This project uses Machine Learning techniques to segment real estate buyers based on their purchasing behaviour, investment patterns, property preferences, and customer characteristics.
 
