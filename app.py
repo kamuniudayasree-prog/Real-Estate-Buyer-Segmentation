@@ -22,7 +22,7 @@ st.set_page_config(
 @st.cache_data
 def load_data():
 
-    file_path = Path(__file__).parent / "real_estate_buyer_segments.csv"
+    file_path = Path(__file__).parent / "demo_real_estate_buyer_segments.csv"
 
     return pd.read_csv(file_path)
 
