@@ -1,0 +1,201 @@
+client_id,client_type,gender,country,region,acquisition_purpose,satisfaction_score,loan_applied,referral_channel,average_age,total_properties,total_investment,average_property_price,average_area,Cluster_No_ClientType,Buyer_Segment
+DEMO0001,Company,Male,USA,Nevada,Home,5,No,Advertisement,26,8,617348,522587,1696,0,Moderate-Value Buyers
+DEMO0002,Company,Female,USA,Nevada,Home,2,No,Referral,56,3,1531534,544717,2479,1,Premium Property Buyers
+DEMO0003,Individual,Female,USA,Nevada,Home,4,Yes,Referral,37,7,1626283,554162,1535,2,Premium Property Buyers
+DEMO0004,Individual,Female,Germany,Colorado,Home,1,Yes,Advertisement,70,3,392324,400611,2323,1,Premium Property Buyers
+DEMO0005,Company,Male,USA,Colorado,Investment,1,No,Referral,51,3,2105808,510841,627,2,Moderate-Value Buyers
+DEMO0006,Company,Male,Australia,Nevada,Investment,3,No,Referral,73,8,1620567,396037,2131,2,Moderate-Value Buyers
+DEMO0007,Company,Male,Canada,Arizona,Home,5,No,Online,65,3,326155,176329,591,2,Moderate-Value Buyers
+DEMO0008,Company,Female,Canada,California,Home,1,Yes,Online,41,3,641815,131007,2176,2,Premium Property Buyers
+DEMO0009,Company,Female,USA,Arizona,Investment,5,No,Advertisement,64,8,1989755,584518,1042,2,Premium Property Buyers
+DEMO0010,Company,Female,Germany,Texas,Home,1,Yes,Online,55,5,760494,270604,1345,2,Premium Property Buyers
+DEMO0011,Individual,Male,Germany,Colorado,Home,2,No,Online,58,2,334707,416397,2055,2,Moderate-Value Buyers
+DEMO0012,Company,Female,Australia,California,Home,4,No,Referral,48,4,1237841,112323,2181,1,Premium Property Buyers
+DEMO0013,Company,Female,USA,California,Investment,1,Yes,Agent,69,6,1867053,473479,1488,0,Premium Property Buyers
+DEMO0014,Individual,Female,Canada,Texas,Investment,5,No,Online,59,4,2216545,212356,2351,0,Moderate-Value Buyers
+DEMO0015,Individual,Female,Germany,Texas,Investment,2,Yes,Agent,72,4,653299,210944,946,1,Moderate-Value Buyers
+DEMO0016,Individual,Male,USA,Nevada,Investment,1,Yes,Online,30,7,1507068,304451,889,1,Moderate-Value Buyers
+DEMO0017,Individual,Male,Germany,Colorado,Investment,3,No,Online,43,2,1822688,507426,1171,1,Moderate-Value Buyers
+DEMO0018,Company,Female,Germany,Colorado,Home,4,Yes,Advertisement,54,7,470102,378600,2384,1,Moderate-Value Buyers
+DEMO0019,Company,Male,Canada,Arizona,Investment,1,Yes,Advertisement,31,2,694274,131367,542,2,Moderate-Value Buyers
+DEMO0020,Company,Male,UK,Nevada,Home,2,No,Advertisement,34,8,517285,154624,753,0,Moderate-Value Buyers
+DEMO0021,Company,Female,Australia,Nevada,Home,3,Yes,Agent,65,8,1686980,503322,1653,2,Premium Property Buyers
+DEMO0022,Company,Female,Australia,Nevada,Investment,2,Yes,Referral,56,2,1508052,334565,1583,0,Moderate-Value Buyers
+DEMO0023,Company,Male,Canada,Nevada,Investment,2,Yes,Online,58,3,2013136,168008,1162,0,Moderate-Value Buyers
+DEMO0024,Individual,Female,Germany,Colorado,Home,3,No,Online,52,5,1597076,488070,966,1,Moderate-Value Buyers
+DEMO0025,Company,Male,USA,Colorado,Home,2,Yes,Online,39,3,2038993,477539,786,2,Moderate-Value Buyers
+DEMO0026,Individual,Female,Germany,Nevada,Home,3,No,Agent,54,5,1480887,216492,1510,1,Premium Property Buyers
+DEMO0027,Individual,Male,Canada,Arizona,Investment,1,No,Advertisement,61,7,2107610,172240,2040,2,Moderate-Value Buyers
+DEMO0028,Company,Female,Australia,California,Investment,3,Yes,Referral,53,5,545546,426459,1990,0,Moderate-Value Buyers
+DEMO0029,Individual,Male,Germany,California,Investment,3,Yes,Agent,46,7,2224401,562465,2453,1,Premium Property Buyers
+DEMO0030,Company,Male,Australia,Arizona,Investment,4,Yes,Advertisement,28,8,2196220,301659,1277,1,Moderate-Value Buyers
+DEMO0031,Individual,Male,USA,Nevada,Investment,3,No,Agent,44,4,446470,372900,844,0,Premium Property Buyers
+DEMO0032,Company,Female,Australia,Colorado,Home,3,Yes,Referral,56,8,1667223,561227,1141,0,Moderate-Value Buyers
+DEMO0033,Individual,Male,Australia,California,Investment,1,Yes,Advertisement,60,8,1355146,398522,881,0,Moderate-Value Buyers
+DEMO0034,Company,Male,UK,Texas,Home,4,Yes,Agent,74,4,379141,235327,2302,1,Premium Property Buyers
+DEMO0035,Company,Female,UK,Texas,Home,5,Yes,Referral,28,5,312115,507700,1189,2,Premium Property Buyers
+DEMO0036,Company,Female,UK,Arizona,Home,1,Yes,Online,51,5,1643276,225703,1776,1,Premium Property Buyers
+DEMO0037,Company,Male,Australia,Nevada,Investment,1,No,Referral,41,7,1874833,418693,2450,2,Moderate-Value Buyers
+DEMO0038,Company,Male,Canada,California,Investment,5,No,Online,36,3,2348891,265575,1579,1,Moderate-Value Buyers
+DEMO0039,Individual,Female,Australia,Nevada,Investment,3,Yes,Agent,46,7,1470439,435938,1986,1,Premium Property Buyers
+DEMO0040,Individual,Female,Canada,California,Home,2,Yes,Advertisement,41,3,1096657,599499,956,0,Moderate-Value Buyers
+DEMO0041,Individual,Female,Canada,Arizona,Home,4,Yes,Advertisement,34,8,947296,593948,1482,2,Moderate-Value Buyers
+DEMO0042,Company,Female,UK,Arizona,Home,2,Yes,Agent,25,4,1849302,407257,582,1,Moderate-Value Buyers
+DEMO0043,Individual,Female,Germany,Texas,Home,5,No,Advertisement,46,8,1978687,598946,2428,1,Moderate-Value Buyers
+DEMO0044,Company,Male,USA,Nevada,Home,1,Yes,Advertisement,50,2,1100101,174069,1622,0,Premium Property Buyers
+DEMO0045,Company,Female,UK,Texas,Home,1,No,Online,42,5,2259406,329189,648,0,Moderate-Value Buyers
+DEMO0046,Individual,Male,UK,Nevada,Investment,4,No,Agent,74,3,1983541,498465,1852,2,Premium Property Buyers
+DEMO0047,Individual,Male,Germany,Texas,Investment,1,Yes,Referral,38,7,2119822,351051,1679,1,Moderate-Value Buyers
+DEMO0048,Company,Male,USA,Colorado,Investment,1,No,Online,71,4,1344257,512417,689,2,Moderate-Value Buyers
+DEMO0049,Individual,Female,Australia,Colorado,Investment,4,No,Agent,53,3,2445472,225541,2017,1,Premium Property Buyers
+DEMO0050,Company,Male,Australia,Colorado,Home,4,No,Online,36,7,1264918,289648,1382,2,Moderate-Value Buyers
+DEMO0051,Company,Male,UK,Colorado,Home,5,No,Referral,60,5,796758,356353,762,0,Premium Property Buyers
+DEMO0052,Company,Female,USA,California,Investment,1,Yes,Referral,59,8,1495225,371830,1603,1,Premium Property Buyers
+DEMO0053,Company,Male,UK,Colorado,Home,1,Yes,Agent,36,5,1473930,415507,899,2,Premium Property Buyers
+DEMO0054,Company,Male,Canada,Arizona,Investment,5,No,Referral,31,6,748625,459687,1263,0,Premium Property Buyers
+DEMO0055,Individual,Female,UK,Arizona,Investment,3,Yes,Online,53,2,328625,231733,1108,0,Premium Property Buyers
+DEMO0056,Individual,Male,UK,California,Investment,3,Yes,Referral,35,6,1807630,275915,1783,2,Premium Property Buyers
+DEMO0057,Company,Male,Australia,Colorado,Home,3,Yes,Online,57,4,1576647,195673,2295,1,Moderate-Value Buyers
+DEMO0058,Company,Male,Australia,Colorado,Investment,5,Yes,Online,30,3,788011,554179,2138,1,Moderate-Value Buyers
+DEMO0059,Individual,Female,Australia,Colorado,Investment,1,Yes,Referral,71,4,1522471,142828,2075,0,Moderate-Value Buyers
+DEMO0060,Individual,Female,Canada,Texas,Investment,5,No,Agent,39,8,616205,410748,1284,1,Moderate-Value Buyers
+DEMO0061,Company,Female,Australia,Nevada,Home,5,Yes,Advertisement,56,7,401376,372670,600,1,Moderate-Value Buyers
+DEMO0062,Individual,Male,USA,Texas,Home,3,Yes,Referral,35,5,2214142,431054,1882,1,Moderate-Value Buyers
+DEMO0063,Company,Male,Germany,Nevada,Investment,2,Yes,Online,47,6,1630228,125592,1903,0,Premium Property Buyers
+DEMO0064,Individual,Female,USA,Colorado,Home,1,Yes,Online,50,6,458056,391126,1319,2,Moderate-Value Buyers
+DEMO0065,Company,Male,USA,Colorado,Home,3,No,Referral,58,8,934457,362351,1744,1,Moderate-Value Buyers
+DEMO0066,Individual,Male,Australia,Texas,Home,2,No,Agent,70,6,762785,332041,1319,0,Premium Property Buyers
+DEMO0067,Company,Female,Germany,Texas,Home,2,No,Agent,58,8,1976273,450877,919,0,Moderate-Value Buyers
+DEMO0068,Individual,Female,Germany,Nevada,Home,4,No,Online,53,4,2283167,330008,623,2,Premium Property Buyers
+DEMO0069,Individual,Male,Germany,Arizona,Home,1,Yes,Online,28,5,1848229,224982,921,1,Moderate-Value Buyers
+DEMO0070,Company,Male,Canada,Nevada,Home,2,No,Agent,41,3,1278080,356911,1754,1,Frequent Portfolio Buyers
+DEMO0071,Individual,Male,Australia,Texas,Home,3,Yes,Advertisement,59,7,1042488,168619,2213,2,Premium Property Buyers
+DEMO0072,Company,Female,Germany,Texas,Home,4,Yes,Referral,37,3,2338540,260400,1586,2,Moderate-Value Buyers
+DEMO0073,Individual,Female,Canada,California,Home,1,Yes,Online,65,4,982568,408623,2008,0,Moderate-Value Buyers
+DEMO0074,Company,Female,UK,Texas,Investment,5,Yes,Online,63,7,1021384,251175,2151,0,Premium Property Buyers
+DEMO0075,Individual,Female,UK,California,Investment,3,Yes,Agent,39,6,819777,270963,2226,2,Premium Property Buyers
+DEMO0076,Company,Male,Canada,Arizona,Home,2,No,Referral,53,2,1282469,241826,2097,1,Premium Property Buyers
+DEMO0077,Individual,Female,Canada,Nevada,Investment,2,No,Agent,53,4,336321,331055,1267,0,Premium Property Buyers
+DEMO0078,Company,Female,Australia,Nevada,Investment,3,No,Referral,35,4,456498,443581,982,0,Moderate-Value Buyers
+DEMO0079,Individual,Female,Australia,California,Home,2,No,Referral,56,5,2238762,198540,1018,1,Moderate-Value Buyers
+DEMO0080,Company,Female,UK,Nevada,Home,4,Yes,Referral,26,3,694583,435126,654,0,Moderate-Value Buyers
+DEMO0081,Company,Female,Germany,Texas,Home,1,No,Online,71,4,1400500,202747,591,1,Premium Property Buyers
+DEMO0082,Company,Male,UK,Colorado,Investment,4,Yes,Advertisement,38,4,1876590,286994,1481,1,Premium Property Buyers
+DEMO0083,Individual,Male,Germany,California,Investment,2,No,Agent,44,6,1699872,410375,2049,1,Moderate-Value Buyers
+DEMO0084,Company,Female,Germany,Nevada,Home,5,Yes,Advertisement,46,6,1376299,129301,954,2,Moderate-Value Buyers
+DEMO0085,Individual,Male,Australia,California,Home,1,Yes,Agent,35,7,2261977,322724,2264,2,Moderate-Value Buyers
+DEMO0086,Company,Female,USA,California,Home,1,No,Referral,51,8,964468,293783,1097,2,Moderate-Value Buyers
+DEMO0087,Individual,Female,USA,Colorado,Investment,3,Yes,Online,27,8,2238904,272395,2168,1,Premium Property Buyers
+DEMO0088,Company,Male,Canada,Texas,Investment,3,Yes,Advertisement,41,2,1328400,118752,1009,1,Premium Property Buyers
+DEMO0089,Individual,Male,Australia,California,Investment,5,No,Online,68,8,1180112,591128,1706,2,Premium Property Buyers
+DEMO0090,Individual,Female,Germany,Nevada,Investment,1,Yes,Agent,52,5,658690,313277,885,0,Moderate-Value Buyers
+DEMO0091,Company,Female,USA,Arizona,Home,5,No,Online,53,2,379973,460596,2097,1,Moderate-Value Buyers
+DEMO0092,Individual,Female,Germany,California,Home,3,No,Online,45,7,934122,244467,2254,0,Premium Property Buyers
+DEMO0093,Individual,Male,USA,California,Home,3,No,Advertisement,71,6,2342823,317029,904,0,Premium Property Buyers
+DEMO0094,Company,Female,USA,Colorado,Home,1,Yes,Referral,40,8,1348173,483381,745,1,Premium Property Buyers
+DEMO0095,Individual,Female,USA,Texas,Investment,4,Yes,Online,61,3,1802025,156273,1241,1,Premium Property Buyers
+DEMO0096,Individual,Female,Australia,Arizona,Investment,2,Yes,Referral,44,6,2212584,358503,2114,0,Moderate-Value Buyers
+DEMO0097,Individual,Male,UK,Nevada,Home,3,No,Agent,30,5,1895476,191878,1160,0,Moderate-Value Buyers
+DEMO0098,Company,Female,Germany,Arizona,Home,3,Yes,Online,43,6,525049,367039,1149,2,Moderate-Value Buyers
+DEMO0099,Individual,Female,Australia,Nevada,Investment,4,No,Advertisement,29,5,1617191,219968,1994,2,Moderate-Value Buyers
+DEMO0100,Company,Male,Australia,Texas,Home,4,No,Agent,27,5,2394529,477844,2349,1,Moderate-Value Buyers
+DEMO0101,Individual,Female,Australia,Nevada,Investment,5,Yes,Agent,25,5,1047419,176559,2411,2,Moderate-Value Buyers
+DEMO0102,Individual,Female,Australia,Colorado,Home,5,No,Advertisement,62,7,1379924,110699,1946,2,Premium Property Buyers
+DEMO0103,Individual,Male,Australia,Colorado,Home,2,Yes,Online,39,5,1544380,296133,1400,2,Moderate-Value Buyers
+DEMO0104,Company,Female,Canada,Colorado,Home,2,Yes,Online,58,5,2136185,109715,564,2,Moderate-Value Buyers
+DEMO0105,Individual,Male,Germany,Colorado,Home,1,Yes,Agent,59,3,1643499,119169,1536,0,Premium Property Buyers
+DEMO0106,Individual,Male,Australia,Arizona,Home,5,Yes,Online,73,2,1954753,218413,712,1,Moderate-Value Buyers
+DEMO0107,Company,Female,Germany,Texas,Home,3,Yes,Referral,49,4,1402127,509379,741,2,Moderate-Value Buyers
+DEMO0108,Individual,Female,Canada,Nevada,Home,5,No,Advertisement,48,2,704772,219264,992,0,Premium Property Buyers
+DEMO0109,Company,Female,Canada,Nevada,Investment,3,No,Referral,36,5,2015499,367926,1736,0,Moderate-Value Buyers
+DEMO0110,Company,Female,Germany,Colorado,Investment,4,No,Online,42,3,871107,319249,2216,0,Moderate-Value Buyers
+DEMO0111,Individual,Male,USA,Colorado,Investment,5,Yes,Agent,39,6,2375406,224481,837,2,Moderate-Value Buyers
+DEMO0112,Company,Female,UK,California,Investment,4,Yes,Advertisement,68,3,1308559,315400,672,2,Moderate-Value Buyers
+DEMO0113,Individual,Male,USA,Texas,Investment,2,Yes,Online,40,5,2386213,135585,1171,1,Premium Property Buyers
+DEMO0114,Company,Female,USA,Arizona,Home,2,No,Online,51,3,1801681,392826,663,2,Premium Property Buyers
+DEMO0115,Company,Female,USA,Nevada,Home,1,Yes,Agent,32,8,2213722,278936,964,2,Premium Property Buyers
+DEMO0116,Individual,Female,Australia,California,Investment,5,No,Agent,70,3,848884,492136,1494,0,Premium Property Buyers
+DEMO0117,Company,Male,Canada,California,Home,4,No,Referral,49,5,2299254,446560,996,1,Premium Property Buyers
+DEMO0118,Company,Female,USA,Nevada,Investment,3,Yes,Advertisement,41,7,1150538,548330,1199,2,Moderate-Value Buyers
+DEMO0119,Company,Female,Canada,Arizona,Investment,2,Yes,Advertisement,53,8,1287471,489954,894,2,Premium Property Buyers
+DEMO0120,Company,Female,Germany,California,Home,2,No,Agent,32,3,359182,138067,1202,0,Moderate-Value Buyers
+DEMO0121,Company,Female,UK,California,Home,3,Yes,Referral,39,4,1666808,273757,2440,0,Premium Property Buyers
+DEMO0122,Individual,Male,Germany,Texas,Home,4,No,Advertisement,51,4,2001667,353334,807,2,Premium Property Buyers
+DEMO0123,Company,Female,Germany,Arizona,Investment,4,Yes,Agent,70,3,1488554,118073,2291,1,Moderate-Value Buyers
+DEMO0124,Individual,Male,Australia,California,Home,5,Yes,Online,74,7,1123346,136035,682,1,Moderate-Value Buyers
+DEMO0125,Company,Male,UK,Arizona,Investment,5,No,Advertisement,31,6,558517,296049,1128,0,Moderate-Value Buyers
+DEMO0126,Individual,Male,Germany,Nevada,Investment,1,Yes,Referral,27,5,1255154,333782,2317,0,Moderate-Value Buyers
+DEMO0127,Individual,Male,Germany,Colorado,Investment,2,No,Referral,53,4,1657133,190373,1009,2,Premium Property Buyers
+DEMO0128,Company,Male,UK,California,Home,5,Yes,Referral,68,6,1005475,445506,2231,0,Premium Property Buyers
+DEMO0129,Company,Male,UK,Texas,Home,4,No,Online,48,3,1048013,190517,1045,2,Moderate-Value Buyers
+DEMO0130,Company,Female,Germany,Nevada,Investment,3,No,Advertisement,27,6,1552078,165450,2087,1,Moderate-Value Buyers
+DEMO0131,Individual,Male,UK,Arizona,Home,4,Yes,Advertisement,44,8,444539,110382,1123,1,Moderate-Value Buyers
+DEMO0132,Company,Male,Germany,Nevada,Home,2,No,Online,70,2,724226,497653,2287,2,Moderate-Value Buyers
+DEMO0133,Individual,Male,Germany,California,Home,4,Yes,Advertisement,39,4,1718897,302043,1093,0,Moderate-Value Buyers
+DEMO0134,Individual,Female,Australia,Arizona,Investment,1,Yes,Online,49,3,2409441,557828,1243,1,Moderate-Value Buyers
+DEMO0135,Individual,Female,USA,Colorado,Investment,2,Yes,Online,54,5,1000336,321427,1750,0,Premium Property Buyers
+DEMO0136,Company,Male,Germany,Nevada,Home,3,No,Online,38,7,998956,161929,2268,1,Moderate-Value Buyers
+DEMO0137,Company,Female,Canada,California,Investment,1,No,Referral,31,8,2289251,333483,2256,2,Moderate-Value Buyers
+DEMO0138,Individual,Male,USA,Texas,Home,2,Yes,Advertisement,41,3,386365,328590,1959,2,Premium Property Buyers
+DEMO0139,Individual,Male,USA,Arizona,Home,3,Yes,Online,68,5,2384298,461008,2448,2,Moderate-Value Buyers
+DEMO0140,Company,Female,USA,Nevada,Home,1,No,Advertisement,44,7,1054950,243401,1945,1,Frequent Portfolio Buyers
+DEMO0141,Individual,Male,Australia,Nevada,Home,1,Yes,Referral,60,7,2249022,356677,1053,0,Premium Property Buyers
+DEMO0142,Company,Female,Germany,Colorado,Investment,2,Yes,Online,33,3,475211,387313,520,0,Moderate-Value Buyers
+DEMO0143,Individual,Female,Australia,Colorado,Investment,5,No,Agent,62,8,363646,187468,1053,0,Moderate-Value Buyers
+DEMO0144,Company,Male,Germany,Texas,Investment,1,Yes,Referral,72,6,565798,134594,896,1,Moderate-Value Buyers
+DEMO0145,Individual,Male,Australia,Texas,Home,1,No,Agent,46,6,1830814,570173,1124,1,Moderate-Value Buyers
+DEMO0146,Company,Female,Australia,California,Home,3,Yes,Advertisement,26,7,2153751,291703,604,1,Moderate-Value Buyers
+DEMO0147,Individual,Male,Canada,California,Home,4,No,Advertisement,48,6,2183376,145033,691,1,Premium Property Buyers
+DEMO0148,Company,Male,Australia,Texas,Investment,2,Yes,Referral,32,2,455683,163133,516,1,Moderate-Value Buyers
+DEMO0149,Company,Male,UK,Texas,Home,2,Yes,Advertisement,35,7,932259,566381,1643,0,Moderate-Value Buyers
+DEMO0150,Individual,Female,Canada,Arizona,Investment,5,No,Agent,37,7,836437,173861,892,1,Moderate-Value Buyers
+DEMO0151,Individual,Female,Australia,Colorado,Investment,5,Yes,Online,41,5,1710822,283362,924,1,Premium Property Buyers
+DEMO0152,Company,Male,USA,California,Investment,2,No,Online,32,6,1669909,587247,628,0,Moderate-Value Buyers
+DEMO0153,Individual,Female,UK,Colorado,Investment,5,Yes,Online,45,8,2111840,393894,1653,1,Moderate-Value Buyers
+DEMO0154,Company,Female,UK,Colorado,Investment,3,No,Referral,42,7,2287755,588371,1071,0,Moderate-Value Buyers
+DEMO0155,Individual,Female,UK,Texas,Investment,2,No,Advertisement,54,8,2206039,140461,2083,0,Frequent Portfolio Buyers
+DEMO0156,Company,Female,Canada,Arizona,Home,5,No,Agent,42,2,866956,567016,528,2,Moderate-Value Buyers
+DEMO0157,Company,Female,Australia,Nevada,Home,2,No,Advertisement,70,5,1755465,178222,1620,2,Premium Property Buyers
+DEMO0158,Company,Male,Australia,Arizona,Investment,4,Yes,Advertisement,71,3,1294170,212020,1533,2,Premium Property Buyers
+DEMO0159,Company,Male,USA,Arizona,Investment,1,Yes,Advertisement,55,8,511830,386370,741,2,Moderate-Value Buyers
+DEMO0160,Company,Male,USA,Colorado,Home,2,No,Online,62,7,1545077,368865,2349,1,Premium Property Buyers
+DEMO0161,Company,Female,UK,Arizona,Investment,1,No,Agent,56,2,2092725,549370,2479,2,Moderate-Value Buyers
+DEMO0162,Individual,Female,USA,California,Investment,5,No,Agent,35,4,861672,120609,731,0,Premium Property Buyers
+DEMO0163,Individual,Male,Canada,Colorado,Home,1,Yes,Advertisement,69,2,821998,545346,1288,1,Premium Property Buyers
+DEMO0164,Individual,Female,Australia,California,Investment,2,Yes,Online,49,2,2107992,230513,1807,2,Moderate-Value Buyers
+DEMO0165,Company,Male,UK,Nevada,Investment,4,Yes,Online,57,5,375388,303981,1214,0,Moderate-Value Buyers
+DEMO0166,Company,Male,USA,Colorado,Investment,5,Yes,Agent,62,3,2075767,204211,1258,1,Premium Property Buyers
+DEMO0167,Company,Male,Canada,Nevada,Home,2,No,Online,65,4,1382660,286321,1301,1,Moderate-Value Buyers
+DEMO0168,Company,Female,Canada,Colorado,Home,5,No,Online,32,6,1600035,542111,1275,2,Moderate-Value Buyers
+DEMO0169,Individual,Female,USA,Texas,Home,3,No,Online,35,6,1983505,587689,2478,1,Moderate-Value Buyers
+DEMO0170,Individual,Male,Australia,Arizona,Investment,1,Yes,Referral,46,8,1797618,498872,1225,0,Premium Property Buyers
+DEMO0171,Company,Male,USA,Texas,Investment,3,Yes,Advertisement,48,2,534386,487009,699,1,Premium Property Buyers
+DEMO0172,Individual,Male,UK,Nevada,Home,2,Yes,Agent,65,5,1545129,436664,1444,0,Moderate-Value Buyers
+DEMO0173,Individual,Male,USA,Arizona,Investment,4,No,Agent,41,5,801174,556956,578,1,Moderate-Value Buyers
+DEMO0174,Company,Female,Canada,Colorado,Investment,5,No,Referral,36,6,495246,426453,2436,2,Moderate-Value Buyers
+DEMO0175,Individual,Female,USA,Arizona,Investment,1,Yes,Advertisement,70,8,811083,129984,1455,0,Premium Property Buyers
+DEMO0176,Company,Male,Australia,California,Investment,5,No,Agent,56,8,2414785,218947,2378,1,Moderate-Value Buyers
+DEMO0177,Individual,Male,Germany,Arizona,Investment,2,Yes,Online,39,8,1312384,304894,1355,1,Premium Property Buyers
+DEMO0178,Company,Female,USA,California,Home,5,Yes,Agent,40,4,1166964,105901,1696,1,Moderate-Value Buyers
+DEMO0179,Company,Female,Australia,Arizona,Investment,1,No,Online,46,3,349104,262624,966,0,Premium Property Buyers
+DEMO0180,Company,Male,Australia,California,Home,2,Yes,Referral,52,4,1163663,322317,1080,0,Moderate-Value Buyers
+DEMO0181,Company,Male,Canada,Nevada,Investment,5,No,Online,44,7,1888878,393199,1939,0,Moderate-Value Buyers
+DEMO0182,Individual,Male,Australia,Texas,Home,4,Yes,Agent,57,7,864678,268757,1439,2,Moderate-Value Buyers
+DEMO0183,Company,Female,Australia,Colorado,Investment,2,No,Agent,34,3,1440234,567181,948,2,Premium Property Buyers
+DEMO0184,Company,Female,Australia,Arizona,Home,2,No,Agent,64,6,2455145,245788,586,0,Premium Property Buyers
+DEMO0185,Company,Female,Australia,Texas,Investment,4,No,Referral,56,3,505768,214099,600,1,Moderate-Value Buyers
+DEMO0186,Individual,Male,UK,Colorado,Home,3,Yes,Referral,74,5,1506861,111138,1531,2,Premium Property Buyers
+DEMO0187,Company,Male,UK,Colorado,Investment,1,Yes,Advertisement,57,7,1071148,266370,1344,0,Premium Property Buyers
+DEMO0188,Individual,Female,Canada,California,Home,3,No,Agent,26,2,1042296,544328,1723,1,Premium Property Buyers
+DEMO0189,Company,Female,USA,Nevada,Investment,5,No,Online,57,2,2365153,123429,2028,2,Moderate-Value Buyers
+DEMO0190,Individual,Male,Australia,Nevada,Home,4,Yes,Referral,57,6,842015,150200,586,1,Moderate-Value Buyers
+DEMO0191,Individual,Female,USA,Texas,Home,3,Yes,Agent,65,5,1877222,302380,542,1,Moderate-Value Buyers
+DEMO0192,Company,Female,USA,Nevada,Investment,2,Yes,Agent,37,4,557681,541460,1908,1,Premium Property Buyers
+DEMO0193,Individual,Male,Canada,Arizona,Investment,5,No,Referral,54,5,394018,348289,2144,1,Premium Property Buyers
+DEMO0194,Company,Female,Australia,Nevada,Home,5,Yes,Advertisement,57,2,1735177,345127,1958,2,Premium Property Buyers
+DEMO0195,Company,Male,Australia,Texas,Investment,3,Yes,Referral,37,2,2298197,463412,907,2,Moderate-Value Buyers
+DEMO0196,Company,Male,Germany,Nevada,Home,3,No,Referral,50,7,2354780,336513,2006,2,Moderate-Value Buyers
+DEMO0197,Individual,Male,USA,Arizona,Home,4,Yes,Online,46,5,529104,117347,1163,0,Premium Property Buyers
+DEMO0198,Individual,Male,USA,California,Home,1,Yes,Online,63,5,1142186,247992,1540,2,Premium Property Buyers
+DEMO0199,Company,Male,UK,Texas,Investment,3,Yes,Advertisement,26,2,493510,131822,2168,1,Premium Property Buyers
+DEMO0200,Company,Male,Germany,California,Home,3,No,Agent,62,4,1458423,539875,647,2,Premium Property Buyers
